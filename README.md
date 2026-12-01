@@ -61,8 +61,6 @@
 
 <!-- DYNAMIC_PROJECTS:START -->
 - [sutavrario pushed Smart_Delivery_ETA_Predictor](https://github.com/sutavrario/Smart_Delivery_ETA_Predictor/compare/24cf5c72c7...348b851037)
-- [sutavrario pushed Smart_Delivery_ETA_Predictor](https://github.com/sutavrario/Smart_Delivery_ETA_Predictor/compare/581223e1eb...24cf5c72c7)
-- [sutavrario created a branch](https://github.com/sutavrario/Smart_Delivery_ETA_Predictor/compare/0000000000...581223e1eb)
 <!-- DYNAMIC_PROJECTS:END -->
 
 ---
