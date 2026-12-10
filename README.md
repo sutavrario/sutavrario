@@ -61,6 +61,7 @@
 
 <!-- DYNAMIC_PROJECTS:START -->
 - [sutavrario pushed Smart_Delivery_ETA_Predictor](https://github.com/sutavrario/Smart_Delivery_ETA_Predictor/compare/24cf5c72c7...348b851037)
+- [sutavrario made this repository public](https://github.com/sutavrario/iedc-ece)
 <!-- DYNAMIC_PROJECTS:END -->
 
 ---
