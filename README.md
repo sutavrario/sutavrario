@@ -60,9 +60,11 @@
 ### 📌 Latest Active Repositories
 
 <!-- DYNAMIC_PROJECTS:START -->
-- [sutavrario pushed iedc-ece](https://github.com/sutavrario/iedc-ece/compare/69c5ce6ae1...54712d6774)
-- [sutavrario pushed Smart_Delivery_ETA_Predictor](https://github.com/sutavrario/Smart_Delivery_ETA_Predictor/compare/24cf5c72c7...348b851037)
-- [sutavrario made this repository public](https://github.com/sutavrario/iedc-ece)
+- [sutavrario pushed iedc-ece](https://github.com/sutavrario/iedc-ece/compare/7bb2cfebdc...704f777a03)
+- [sutavrario pushed iedc-ece](https://github.com/sutavrario/iedc-ece/compare/2d179e5480...ec182a340e)
+- [sutavrario pushed iedc-ece](https://github.com/sutavrario/iedc-ece/compare/df4fe02cd9...2d179e5480)
+- [sutavrario pushed iedc-ece](https://github.com/sutavrario/iedc-ece/compare/323d19fa48...df4fe02cd9)
+- [sutavrario pushed iedc-ece](https://github.com/sutavrario/iedc-ece/compare/0997f6973e...323d19fa48)
 <!-- DYNAMIC_PROJECTS:END -->
 
 ---
